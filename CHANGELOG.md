@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed the MIT license file and the README's license section. No reuse license is offered for current work.
+
 ## v0.3.0 - 2026-09-16
 
 - Added "Co-authored by Codex and Claude" to the generated architecture map and
