@@ -1,0 +1,18 @@
+{
+  "about": "Basic checks for the coordination skill.",
+  "suites": [
+    {
+      "name": "Shell syntax",
+      "checks": "Every shell script can be read by Bash.",
+      "check": "shell-syntax"
+    },
+    {
+      "name": "Guide links",
+      "checks": "Links between the guides lead to files that exist.",
+      "check": "markdown-links"
+    }
+  ],
+  "gaps": [
+    "The two session scripts have no behavior tests."
+  ]
+}
