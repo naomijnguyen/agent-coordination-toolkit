@@ -1,4 +1,6 @@
-# Bootwitch AGENTS
+# Agent Coordination Toolkit
+
+The skill is still called `bootwitch-agents`.
 
 A reusable coordination skill for parallel coding agents working in the same repository.
 
@@ -23,7 +25,7 @@ The method grew out of **Bootwitch Doctor**, a five-agent repository repair expe
 Clone the repository into your Codex skills directory:
 
 ```bash
-git clone https://github.com/naomijnguyen/bootwitch-agents.git \
+git clone https://github.com/naomijnguyen/agent-coordination-toolkit.git \
   ~/.codex/skills/bootwitch-agents
 ```
 
@@ -32,7 +34,7 @@ Restart Codex after installation. Invoke it with `$bootwitch-agents` or ask Code
 ## Install For Claude Code
 
 ```bash
-git clone https://github.com/naomijnguyen/bootwitch-agents.git \
+git clone https://github.com/naomijnguyen/agent-coordination-toolkit.git \
   ~/.claude/skills/bootwitch-agents
 ```
 

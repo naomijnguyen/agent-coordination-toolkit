@@ -5,7 +5,7 @@ interface:
 
 install:
   method: git
-  repository: "https://github.com/naomijnguyen/bootwitch-agents.git"
+  repository: "https://github.com/naomijnguyen/agent-coordination-toolkit.git"
   target: "~/.claude/skills/bootwitch-agents"
-  command: "git clone https://github.com/naomijnguyen/bootwitch-agents.git ~/.claude/skills/bootwitch-agents"
+  command: "git clone https://github.com/naomijnguyen/agent-coordination-toolkit.git ~/.claude/skills/bootwitch-agents"
   invoke: "/bootwitch-agents"
