@@ -91,6 +91,24 @@ Existing entries are never rewritten. Corrections are new entries that reference
 
 See [OVERVIEW.md](OVERVIEW.md) for the working method and [ARCHITECTURE.md](ARCHITECTURE.md) for the coordination flow and file-authority model.
 
+## Versions
+
+<!-- versions:start -->
+| Version | Date | What's different |
+|---|---|---|
+| `v0.4.0` | 2027-01-01 | Includes the Claude Code plugin, which had its own repo before. |
+| `v0.3.0` | 2026-09-16 | Renames the skill to `bootwitch-agents`, so older installs must be replaced. |
+| `v0.2.0` | 2026-09-16 | Adds a documentation role and a record of every project touched. |
+| `v0.1.1` | 2026-09-16 | Install steps that work on any computer. |
+| `v0.1.0` | 2026-09-16 | First release: templates for assignments and handoffs, and shared notes with a lock. |
+<!-- versions:end -->
+
+## Related projects
+
+| Project | Same | Different | Choose it when |
+|---|---|---|---|
+| [agent-coordination-plugin](https://github.com/naomijnguyen/agent-coordination-plugin) | The same skill, packaged for Claude Code | An earlier separate copy, now included here | You already installed it and haven't moved yet |
+
 ## Design Principles
 
 1. Map before editing.

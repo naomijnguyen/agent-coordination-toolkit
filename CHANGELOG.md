@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The README lists every version and compares related projects.
+
 ## v0.4.0 - 2027-01-01
 
 - The Claude Code plugin `5-agents-1-repo` is now packaged here. Its old repository, `agent-coordination-plugin`, points to this one.
