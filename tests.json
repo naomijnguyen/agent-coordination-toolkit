@@ -2,6 +2,16 @@
   "about": "Basic checks for the coordination skill.",
   "suites": [
     {
+      "name": "Plugin copy",
+      "checks": "The packaged plugin has the same skill files as the top of this repo.",
+      "run": "scripts/sync_plugin.sh --check"
+    },
+    {
+      "name": "JSON files",
+      "checks": "Every JSON file is valid.",
+      "check": "json"
+    },
+    {
       "name": "Shell syntax",
       "checks": "Every shell script can be read by Bash.",
       "check": "shell-syntax"

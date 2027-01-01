@@ -20,6 +20,17 @@ The method grew out of **Bootwitch Doctor**, a five-agent repository repair expe
 - mutable status reports maintained by an integration lead;
 - scripts for creating sessions and safely appending shared notes.
 
+## Install As A Claude Code Plugin
+
+```text
+/plugin marketplace add naomijnguyen/agent-coordination-toolkit
+/plugin install 5-agents-1-repo@5-agents-1-repo
+```
+
+The plugin is called `5-agents-1-repo`. It used to have its own repository, `agent-coordination-plugin`.
+
+To install it as a plain skill instead, use one of the two sections below.
+
 ## Install For Codex
 
 Clone the repository into your Codex skills directory:
@@ -73,7 +84,9 @@ Existing entries are never rewritten. Corrections are new entries that reference
 ├── handoffs/shared_notes.md
 ├── scripts/
 ├── sessions/
-└── templates/
+├── templates/
+├── .claude-plugin/marketplace.json
+└── plugins/5-agents-1-repo/    copy made by scripts/sync_plugin.sh
 ```
 
 See [OVERVIEW.md](OVERVIEW.md) for the working method and [ARCHITECTURE.md](ARCHITECTURE.md) for the coordination flow and file-authority model.

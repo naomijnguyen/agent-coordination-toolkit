@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.4.0 - 2027-01-01
+
+- The Claude Code plugin `5-agents-1-repo` is now packaged here. Its old repository, `agent-coordination-plugin`, points to this one.
+- Added `scripts/sync_plugin.sh`, which updates the packaged copy, and a check that the two match.
 - Removed the MIT license file and the README's license section. No reuse license is offered for current work.
 
 ## v0.3.0 - 2026-09-16
